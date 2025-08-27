@@ -1,0 +1,14 @@
+.river {
+    &__img {
+        width: 100%;
+        height: 740px;
+
+        @include vp-1023 {
+            height: 460px;
+        }
+
+        @include vp-767 {
+            height: 300px;
+        }
+    }
+}
